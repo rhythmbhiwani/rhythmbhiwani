@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Claude and the Riemann Hypothesis: What Was Proved](https://logicdecode.in/blog/claude-riemann-hypothesis-proof-lean-2026)
 - [AI Found Weak Spots in Internet Encryption. What Now?](https://logicdecode.in/blog/ai-encryption-weaknesses-post-quantum-2026)
 - [Nvidia Buys Hugging Face for $12.9B: What Changes for You](https://logicdecode.in/blog/nvidia-acquires-hugging-face-2026)
 - [Project: ship Linkstash to a live URL](https://logicdecode.in/blog/deploy-project-ship-linkstash)
 - [Logs, monitoring and knowing when it breaks](https://logicdecode.in/blog/logs-and-monitoring)
-- [Environment variables and config in production](https://logicdecode.in/blog/environment-and-config)
 <!-- BLOG-POST-LIST:END -->
 
 ---
