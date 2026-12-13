@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [OpenAI&#39;s Unique Games Proof: Why &#39;Good Enough&#39; Is Hard](https://logicdecode.in/blog/openai-unique-games-conjecture-proof-2026)
 - [Main Axis vs Cross Axis in CSS Flexbox, Drawn Out](https://logicdecode.in/blog/css-main-axis-vs-cross-axis)
 - [Qwen4-35B-A3B: What the Name Means and If You Can Run It](https://logicdecode.in/blog/qwen4-35b-a3b-run-locally)
 - [The 87-Year-Old Conjecture Claude Broke With One Formula](https://logicdecode.in/blog/claude-jacobian-conjecture-counterexample-2026)
 - [Python Dictionary keys&lpar;&rpar;, values&lpar;&rpar; and items&lpar;&rpar; With Examples](https://logicdecode.in/blog/python-dictionary-keys-values-items)
-- [Claude and the Riemann Hypothesis: What Was Proved](https://logicdecode.in/blog/claude-riemann-hypothesis-proof-lean-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
