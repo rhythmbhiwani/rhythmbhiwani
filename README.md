@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [How to Play FLAMES: Rules, Worked Example and the Algorithm](https://logicdecode.in/blog/flames-game-algorithm)
+- [Build a Number Guessing Game in Python](https://logicdecode.in/blog/python-number-guessing-game)
 - [Python 3.15: The New Features Worth Using First](https://logicdecode.in/blog/python-3-15-new-features)
 - [OpenAI&#39;s Unique Games Proof: Why &#39;Good Enough&#39; Is Hard](https://logicdecode.in/blog/openai-unique-games-conjecture-proof-2026)
 - [Main Axis vs Cross Axis in CSS Flexbox, Drawn Out](https://logicdecode.in/blog/css-main-axis-vs-cross-axis)
-- [Qwen4-35B-A3B: What the Name Means and If You Can Run It](https://logicdecode.in/blog/qwen4-35b-a3b-run-locally)
-- [The 87-Year-Old Conjecture Claude Broke With One Formula](https://logicdecode.in/blog/claude-jacobian-conjecture-counterexample-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
