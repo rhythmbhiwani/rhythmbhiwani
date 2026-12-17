@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [JavaScript Click Event: 7 Examples You Can Run](https://logicdecode.in/blog/javascript-click-event-examples)
 - [How to Play FLAMES: Rules, Worked Example and the Algorithm](https://logicdecode.in/blog/flames-game-algorithm)
 - [Build a Number Guessing Game in Python](https://logicdecode.in/blog/python-number-guessing-game)
 - [Python 3.15: The New Features Worth Using First](https://logicdecode.in/blog/python-3-15-new-features)
 - [OpenAI&#39;s Unique Games Proof: Why &#39;Good Enough&#39; Is Hard](https://logicdecode.in/blog/openai-unique-games-conjecture-proof-2026)
-- [Main Axis vs Cross Axis in CSS Flexbox, Drawn Out](https://logicdecode.in/blog/css-main-axis-vs-cross-axis)
 <!-- BLOG-POST-LIST:END -->
 
 ---
