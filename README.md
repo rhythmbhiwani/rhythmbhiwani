@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Build a Digital Clock in JavaScript](https://logicdecode.in/blog/javascript-digital-clock)
 - [Why 5 == 5.0 Is True in Python &lpar;and 0.1 + 0.2 Isn&#39;t 0.3&rpar;](https://logicdecode.in/blog/python-int-float-equality)
 - [JavaScript Click Event: 7 Examples You Can Run](https://logicdecode.in/blog/javascript-click-event-examples)
 - [How to Play FLAMES: Rules, Worked Example and the Algorithm](https://logicdecode.in/blog/flames-game-algorithm)
 - [Build a Number Guessing Game in Python](https://logicdecode.in/blog/python-number-guessing-game)
-- [Python 3.15: The New Features Worth Using First](https://logicdecode.in/blog/python-3-15-new-features)
 <!-- BLOG-POST-LIST:END -->
 
 ---
