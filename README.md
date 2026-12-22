@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [How to Center a Div: Every Method Worth Knowing](https://logicdecode.in/blog/css-center-a-div)
 - [Python is vs ==: The Difference, With Examples](https://logicdecode.in/blog/python-is-vs-equals)
 - [Why React useEffect Runs Twice &lpar;and What to Do&rpar;](https://logicdecode.in/blog/react-useeffect-runs-twice)
 - [Build a Digital Clock in JavaScript](https://logicdecode.in/blog/javascript-digital-clock)
 - [Why 5 == 5.0 Is True in Python &lpar;and 0.1 + 0.2 Isn&#39;t 0.3&rpar;](https://logicdecode.in/blog/python-int-float-equality)
-- [JavaScript Click Event: 7 Examples You Can Run](https://logicdecode.in/blog/javascript-click-event-examples)
 <!-- BLOG-POST-LIST:END -->
 
 ---
