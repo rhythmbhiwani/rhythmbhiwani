@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [for Loop vs while Loop in Python: Which One to Use](https://logicdecode.in/blog/python-for-loop-vs-while-loop)
 - [Build a Calculator in JavaScript Without eval](https://logicdecode.in/blog/javascript-calculator)
 - [How to Center a Div: Every Method Worth Knowing](https://logicdecode.in/blog/css-center-a-div)
 - [Python is vs ==: The Difference, With Examples](https://logicdecode.in/blog/python-is-vs-equals)
 - [Why React useEffect Runs Twice &lpar;and What to Do&rpar;](https://logicdecode.in/blog/react-useeffect-runs-twice)
-- [Build a Digital Clock in JavaScript](https://logicdecode.in/blog/javascript-digital-clock)
 <!-- BLOG-POST-LIST:END -->
 
 ---
