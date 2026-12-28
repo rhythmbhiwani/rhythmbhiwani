@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Take Integer Input in Python Without Crashing](https://logicdecode.in/blog/python-input-integer-validation)
 - [JavaScript Projects for Beginners, in the Order to Build Them](https://logicdecode.in/blog/javascript-projects-for-beginners)
 - [The 11 Lines of Code That Broke the Internet: left-pad](https://logicdecode.in/blog/left-pad-npm-incident-2016)
 - [Python Projects for Beginners, in the Order to Build Them](https://logicdecode.in/blog/python-projects-for-beginners)
 - [for Loop vs while Loop in Python: Which One to Use](https://logicdecode.in/blog/python-for-loop-vs-while-loop)
-- [Build a Calculator in JavaScript Without eval](https://logicdecode.in/blog/javascript-calculator)
 <!-- BLOG-POST-LIST:END -->
 
 ---
