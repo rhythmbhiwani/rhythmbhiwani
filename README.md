@@ -43,11 +43,11 @@
 
 ### 🎬 Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [How Encryption Actually Works &lpar;3D Animation&rpar;](https://www.youtube.com/watch?v=SWM0nxkh9tU)
 - [#5 YouTube Downloader - Python Projects for Beginners](https://www.youtube.com/watch?v=9rCwLw8Zngg)
 - [#6 Random Password Generator - Python Projects for Beginners](https://www.youtube.com/watch?v=BxteBmqNoSA)
 - [#7 Currency Converter - Python Projects for Beginners](https://www.youtube.com/watch?v=XJv4s7zNOZE)
 - [#3 Weather App - Python Projects for Beginners](https://www.youtube.com/watch?v=axO3Aed1omY)
-- [#4 Bulk rename files/folders - Python Project for Beginners](https://www.youtube.com/watch?v=70_uLBboqLM)
 <!-- YOUTUBE:END -->
 
 ---
