@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Build a New Year Countdown Timer in JavaScript](https://logicdecode.in/blog/javascript-countdown-timer)
 - [Should You Commit .gitignore? Yes, and Here&#39;s Why](https://logicdecode.in/blog/should-gitignore-be-committed)
 - [Take Integer Input in Python Without Crashing](https://logicdecode.in/blog/python-input-integer-validation)
 - [JavaScript Projects for Beginners, in the Order to Build Them](https://logicdecode.in/blog/javascript-projects-for-beginners)
 - [The 11 Lines of Code That Broke the Internet: left-pad](https://logicdecode.in/blog/left-pad-npm-incident-2016)
-- [Python Projects for Beginners, in the Order to Build Them](https://logicdecode.in/blog/python-projects-for-beginners)
 <!-- BLOG-POST-LIST:END -->
 
 ---
