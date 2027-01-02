@@ -32,11 +32,11 @@
 
 ### 📝 Recent Blogs
 <!-- BLOG-POST-LIST:START -->
+- [Y2K: The Bug That Didn&#39;t End the World, and Why](https://logicdecode.in/blog/y2k-bug-what-really-happened)
 - [How to Start DSA: A 12-Week Plan You Can Finish](https://logicdecode.in/blog/how-to-start-dsa)
 - [The Leap Year Loop That Froze Every Zune 30](https://logicdecode.in/blog/zune-leap-year-bug-2008)
 - [Build a New Year Countdown Timer in JavaScript](https://logicdecode.in/blog/javascript-countdown-timer)
 - [Should You Commit .gitignore? Yes, and Here&#39;s Why](https://logicdecode.in/blog/should-gitignore-be-committed)
-- [Take Integer Input in Python Without Crashing](https://logicdecode.in/blog/python-input-integer-validation)
 <!-- BLOG-POST-LIST:END -->
 
 ---
